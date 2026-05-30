@@ -2,23 +2,35 @@
 
 **Full-Stack Developer** based in Brazil. Computer Engineering graduate (Universidade Positivo, 2024).
 
-I build the back-end (Python, Node.js) and the data layer (SQL, Pandas, Power BI). Currently leveling up on the front-end (React, Next.js).
+I build back-ends (Python, Node.js) and data layers (SQL, Pandas, Power BI), and I'm leveling up on the front-end (React, Next.js).
 
-## What I do
-- 🛠️ **Back-end:** Python (FastAPI, Flask), Node.js (Express)
-- 📊 **Data:** SQL, MySQL, PostgreSQL, Pandas, Power BI
-- 🌐 **Front-end:** JavaScript, HTML/CSS, learning React + Next.js
-- ⚙️ **Tooling:** Git, Linux, Docker (basics)
+## 🚀 Featured projects
 
-## Background
-- 1.5+ years as Data Analyst @ SCC Comercial — built dashboards (Power BI), automated reports (Python), maintained MySQL databases
-- 1+ year as IT Technician @ Quatro Barras municipality — full IT support across departments
-- Computer Engineering degree (2020-2024)
+| Project | What it is | Stack |
+|---------|-----------|-------|
+| [**mini-crm**](https://github.com/Jeipocalo/mini-crm) | Sales CRM with auth, contacts CRUD, drag-and-drop pipeline and a metrics dashboard | Next.js 14 · TypeScript · Supabase · Tailwind |
+| [**task-manager**](https://github.com/Jeipocalo/task-manager) | Full-stack task manager with hand-rolled JWT auth and a Kanban board (tested backend) | React + Vite · Express · Prisma · PostgreSQL |
+| [**api-receitas**](https://github.com/Jeipocalo/api-receitas) | REST API for recipes — CRUD, search and filtering, auto OpenAPI docs, 12 tests | FastAPI · SQLModel · SQLite · pytest |
 
-## Open to
-Full-stack development projects (freelance, contract, full-time). Remote anywhere. Brazil + international.
+## 🛠️ What I work with
 
-## Reach me
+- **Back-end:** Python (FastAPI, Flask), Node.js (Express)
+- **Data:** SQL, MySQL, PostgreSQL, Pandas, Power BI
+- **Front-end:** JavaScript / TypeScript, React, Next.js, Tailwind CSS
+- **Tooling:** Git, Linux, Docker (basics)
+
+## 💼 Background
+
+- **1.5+ years as Data Analyst** @ SCC Comercial — Power BI dashboards, Python report automation, MySQL databases
+- **1+ year as IT Technician** @ Quatro Barras municipality — full IT support across departments
+- **B.Sc. in Computer Engineering** (2020–2024)
+
+## 📫 Reach me
+
 - 📧 jeipocalo@gmail.com
-- 💼 https://www.linkedin.com/in/joao-vendramel/
-- 🌐 Portfolio in progress — see pinned repos
+- 💼 [linkedin.com/in/joao-vendramel](https://www.linkedin.com/in/joao-vendramel)
+- 💻 [github.com/Jeipocalo](https://github.com/Jeipocalo)
+
+---
+
+*Open to full-stack projects — freelance, contract or full-time. Remote, Brazil & international.*
